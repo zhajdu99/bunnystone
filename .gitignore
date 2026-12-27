@@ -2,6 +2,7 @@
 .env
 .env.*
 !.env.example
+/backend/connect.php
 
 # Dependencies
 vendor/
