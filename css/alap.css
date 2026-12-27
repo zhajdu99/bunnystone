@@ -1,0 +1,75 @@
+/* Alap színek */
+body { background-color:#f7f3ed; color:#3f3a35; }
+h1 { color:#38332e; }
+h2 { color:#403a34; }
+h3 { color:#403a34; }
+h4 { color:#49423b; }
+.text-darks { color:#3f3a35 !important; }
+
+/* Navbar */
+.navbar { background-color:#dbd7d0 !important; color:#3f3a35 !important; border-bottom:1px solid #cfc9c1; }
+.navbar-dark .navbar-brand, .navbar-dark .navbar-nav .nav-link { color:#3f3a35; }
+.navbar-dark .navbar-brand:hover, .navbar-dark .navbar-nav .nav-link:hover { color:#756c63; }
+
+#multi {
+    width:10rem; height:34px; padding:4px 10px; margin-right:10px;
+    border:1px solid #bdb6ac; border-radius:8px; background-color:#f7f3ed;
+    color:#3f3a35; font-family:'Nunito Sans',sans-serif; font-size:14px;
+    outline:none; cursor:pointer;
+}
+#multi:focus { border-color:#9e968b; box-shadow:0 0 0 2px rgba(120,110,100,.12); }
+
+.navbar .btn-multi {
+    height:34px; padding:4px 10px; border:1px solid #bdb6ac !important;
+    border-radius:8px; background-color:#f7f3ed !important; color:#5b554f !important;
+    font-family:'Nunito Sans',sans-serif; font-size:14px; line-height:1; cursor:pointer;
+    transition:background-color .15s ease-in-out,color .15s ease-in-out,border-color .15s ease-in-out;
+}
+.navbar .btn-multi:hover {
+    background-color:#ebe4da !important; border-color:#a9a197 !important; color:#2f2b27 !important;
+}
+
+/* LAYOUT */
+@media (min-width:768px) {
+    .balOldal { background-color:#f7f3ed; }
+    .header-img { border:1px solid #e2dbd1; box-shadow:0 2px 8px rgba(70,60,50,.08); }
+    .jobbOldal { background-color:#fcfaf6; box-shadow:-3px 0 8px rgba(70,60,50,.10); }
+    .content { background-color:#fcfaf6; color:#3f3a35; }
+
+    .foListaElem { border-bottom:1px solid rgba(80,70,60,.10); }
+    .foListaElem p, .foListaElem a { color:#5b554f; }
+    .foListaElem a:hover { color:#2f2b27; }
+    .foListaElem p:hover { background-color:#ebe4da; }
+
+    /* Karakterlista */
+    .gallery-div > a > .character-image-container .character-image {
+        border:1px solid #9c9388;
+        background-color:#fffdf9;
+    }
+
+    /* Hozzászólások */
+    .story-post { border:1px solid #e2dbd1; background-color:#fffdf9; }
+
+    /* Instagram */
+    .instagram-post {
+        border:1px solid #e2dbd1; background-color:#fffdf9;
+        box-shadow:0 2px 8px rgba(70,60,50,.06);
+    }
+    .instagram-post-header, .instagram-post-content { background-color:#fffdf9; }
+    .instagram-post-description { color:#4a443e; }
+}
+
+@media (max-width:768px) {
+    .foLista a { color:#5b554f; }
+    .foLista { background-color:rgba(247,243,237,.95); }
+    .foLista a:hover { color:#2f2b27; }
+    .jobbOldal, .content { background-color:#f7f3ed; }
+    .content { color:#3f3a35; }
+    .story-post { background-color:#fffdf9; border-color:#e2dbd1; }
+}
+
+/* Modal */
+.modal-content { background-color:#fffdf9; color:#3f3a35; border:1px solid #e2dbd1; }
+.modal-header, .modal-body, .modal-footer { background-color:#fffdf9; color:#3f3a35; }
+.modal-header { border-bottom:1px solid #e2dbd1; }
+.modal-footer { border-top:1px solid #e2dbd1; }

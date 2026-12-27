@@ -1,0 +1,233 @@
+/* Alap színek */
+body {
+    background-color: #1d1d1d;
+    color: #e8e3dd;
+}
+
+h1 {
+    color: #eee8e1;
+}
+
+h2 {
+    color: #e8e1da;
+}
+
+h3 {
+    color: #e1dad3;
+}
+
+h4 {
+    color: #d8d0c8;
+}
+
+.text-darks {
+    color: #f1ece7 !important;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #252525 !important;
+    color: #e8e3dd !important;
+    border-bottom: 1px solid #3a3836;
+}
+
+.navbar-dark .navbar-brand,
+.navbar-dark .navbar-nav .nav-link {
+    color: #e8e3dd;
+}
+
+.navbar-dark .navbar-brand:hover,
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #bdb5ad;
+}
+
+#multi {
+    width: 10rem;
+    height: 34px;
+    padding: 4px 10px;
+    margin-right: 10px;
+    border: 1px solid #5a5550;
+    border-radius: 8px;
+    background-color: #302e2c;
+    color: #e8e3dd;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+#multi:focus {
+    border-color: #777069;
+    box-shadow: 0 0 0 2px rgba(180, 170, 160, 0.10);
+}
+
+.navbar .btn-multi {
+    height: 34px;
+    padding: 4px 10px;
+    border: 1px solid #5a5550 !important;
+    border-radius: 8px;
+    background-color: #302e2c !important;
+    color: #e8e3dd !important;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background-color .15s ease-in-out,
+        color .15s ease-in-out,
+        border-color .15s ease-in-out;
+}
+
+.navbar .btn-multi:hover {
+    background-color: #3a3734 !important;
+    border-color: #777069 !important;
+    color: #ffffff !important;
+}
+
+
+/* LAYOUT */
+@media (min-width: 768px) {
+
+    /* DESKTOP */
+    .balOldal {
+        background-color: #1d1d1d;
+    }
+
+    .header-img {
+        border: 1px solid #45413e;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.30);
+    }
+
+    .jobbOldal {
+        background-color: #222222;
+        box-shadow: -3px 0 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .content {
+        background-color: #222222;
+        color: #e8e3dd;
+    }
+
+    .foListaElem {
+        border-bottom: 1px solid rgba(220, 215, 205, 0.10);
+    }
+
+    .foListaElem p {
+        color: #d8d1ca;
+
+    }
+
+    .foListaElem a {
+        color: #d8d1ca;
+    }
+
+    .foListaElem a:hover {
+        color: #ffffff;
+    }
+
+    .foListaElem p:hover {
+        background-color: #302e2c;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Mobil */
+    .foLista a {
+        color: #ffffff;
+    }
+
+    .foLista {
+        background-color: rgba(0, 0, 0, .9);
+    }
+
+    .foLista a:hover {
+        color: hsl(0, 0%, 77%);
+    }
+
+    .jobbOldal,
+    .content {
+        background-color: #1d1d1d;
+    }
+
+    .content {
+        color: #e8e3dd;
+    }
+}
+
+/* CHARACTER LIST */
+@media (min-width: 768px) {
+
+    /* DESKTOP */
+    .gallery-div>a>.character-image-container .character-image {
+        border: 1px solid #817a73;
+        background-color: #2a2826;
+    }
+}
+
+/* STORY */
+@media (min-width: 768px) {
+
+    /* DESKTOP */
+    .story-post {
+        border: 1px solid #45413e;
+        background-color: #292827;
+    }
+}
+@media (max-width: 768px) {
+    /* MOBIL */
+    .story-post {
+        background-color: #292827;
+        border-color: #45413e;
+    }
+}
+
+/* INSTA */
+@media (min-width: 768px) {
+
+    /* DESKTOP */
+    .instagram-post {
+        border: 1px solid #45413e;
+        background-color: #292827;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.20);
+    }
+    .instagram-post-header {
+        background-color: #292827;
+    }
+    .instagram-post-content {
+        background-color: #292827;
+    }
+    .instagram-post-description {
+        color: #d8d1ca;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Mobil */
+    .modal-content {
+        background-color: #1a1a1a;
+        color: #f5f5f5;
+        border: 1px solid #333;
+    }
+
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+    border: 1px solid #333;
+}
+
+.modal-header,
+.modal-body,
+.modal-footer {
+    background-color: #1a1a1a;
+    color: #f5f5f5;
+}
+
+.modal-header {
+    border-bottom: 1px solid #333;
+}
+
+.modal-footer {
+    border-top: 1px solid #333;
+}
