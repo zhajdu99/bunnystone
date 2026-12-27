@@ -1,4 +1,4 @@
-
+```mermaid
 erDiagram
     USERS ||--o{ CHARACTERS : manages
     SPECIES ||--o{ CHARACTERS : classifies
@@ -125,3 +125,4 @@ erDiagram
         varchar toolName
         text toolDesc
     }
+```
