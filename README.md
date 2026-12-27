@@ -64,3 +64,25 @@ It represents practical experience with PHP-based backend development, relationa
 ---
 
 *Built with creativity, code, and a love for storytelling.* 🐰
+
+## Screenshots
+
+### Character Gallery
+Explore character profiles and visual representations.
+
+![Character Gallery](screenshots/character-gallery.png)
+
+### Story Management
+Browse role-playing threads, track activity, and manage stories.
+
+![Story Threads](screenshots/story-threads.png)
+
+### Story Details
+View individual story chapters and character contributions.
+
+![Story Details](screenshots/story-details.png)
+
+### Social Feed
+A community-oriented space for sharing posts and visual content.
+
+![Social Feed](screenshots/social-feed.png)
